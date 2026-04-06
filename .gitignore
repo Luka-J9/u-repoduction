@@ -1,0 +1,10 @@
+.bloop
+.metals
+project/boot
+target
+.history
+.vscode
+.sbtrc
+.semanticdb
+metals.sbt
+.bsp/
